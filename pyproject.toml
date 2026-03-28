@@ -1,0 +1,26 @@
+[project]
+name = "ExcelUnlocker"
+version = "1"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cyclopts>=4.10.1",
+]
+
+[project.scripts]
+excelunlocker = "src.main:app"
+
+[build-system]
+requires = ["uv-build>=0.7.19"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "src"
+
+[dependency-groups]
+dev = [
+    "pyrefly>=0.58.0",
+    "ruff>=0.15.8",
+]
